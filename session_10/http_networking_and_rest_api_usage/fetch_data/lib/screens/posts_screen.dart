@@ -14,12 +14,24 @@ class PostsScreen extends StatefulWidget {
 }
 
 class _PostsScreenState extends State<PostsScreen> {
-  late final Future<List<Post>> _posts = fetchPosts();
+  late Future<List<Post>> _posts = fetchPosts();
+
+  void _refreshPosts() {
+    print('Refreshing posts...');
+    setState(() {
+      _posts = fetchPosts();
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Posts')),
+      appBar: AppBar(
+        title: const Text('Posts'),
+        actions: [
+          IconButton(onPressed: _refreshPosts, icon: const Icon(Icons.refresh)),
+        ],
+      ),
       body: FutureBuilder<List<Post>>(
         future: _posts,
         builder: (context, snapshot) {

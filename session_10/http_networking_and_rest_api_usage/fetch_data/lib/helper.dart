@@ -24,15 +24,10 @@ Future<List<Album>> fetchAlbums() async {
 }
 
 Future<List<Photo>> fetchPhotos(int albumId) async {
-  final uri = Uri.https(
-    'jsonplaceholder.typicode.com',
-    '/photos',
-    {'albumId': '$albumId'},
-  );
-  final response = await http.get(
-    uri,
-    headers: {'Accept': 'application/json'},
-  );
+  final uri = Uri.https('jsonplaceholder.typicode.com', '/photos', {
+    'albumId': '$albumId',
+  });
+  final response = await http.get(uri, headers: {'Accept': 'application/json'});
 
   if (response.statusCode != 200) {
     throw Exception('Failed to load photos (${response.statusCode})');
@@ -61,15 +56,10 @@ Future<List<Post>> fetchPosts() async {
 }
 
 Future<List<Comment>> fetchComments(int postId) async {
-  final uri = Uri.https(
-    'jsonplaceholder.typicode.com',
-    '/comments',
-    {'postId': '$postId'},
-  );
-  final response = await http.get(
-    uri,
-    headers: {'Accept': 'application/json'},
-  );
+  final uri = Uri.https('jsonplaceholder.typicode.com', '/comments', {
+    'postId': '$postId',
+  });
+  final response = await http.get(uri, headers: {'Accept': 'application/json'});
 
   if (response.statusCode != 200) {
     throw Exception('Failed to load comments (${response.statusCode})');

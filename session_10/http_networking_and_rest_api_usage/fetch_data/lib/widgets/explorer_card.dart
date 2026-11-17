@@ -31,7 +31,8 @@ class ExplorerCard extends StatelessWidget {
               SizedBox(
                 width: 68,
                 height: 68,
-                child: leading ??
+                child:
+                    leading ??
                     DecoratedBox(
                       decoration: BoxDecoration(
                         color: colors.secondaryContainer,
@@ -49,18 +50,16 @@ class ExplorerCard extends StatelessWidget {
                       title,
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
-                      style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                            fontWeight: FontWeight.w700,
-                          ),
+                      style: Theme.of(context).textTheme.titleMedium
+                          ?.copyWith(fontWeight: FontWeight.w700),
                     ),
                     const SizedBox(height: 5),
                     Text(
                       subtitle,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                            color: colors.onSurfaceVariant,
-                          ),
+                      style: Theme.of(context).textTheme.bodySmall
+                          ?.copyWith(color: colors.onSurfaceVariant),
                     ),
                   ],
                 ),
