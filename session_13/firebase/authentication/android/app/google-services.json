@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "544666706960",
+    "project_id": "flutterfire-ui-codelab-a324e",
+    "storage_bucket": "flutterfire-ui-codelab-a324e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:544666706960:android:b3251d1ed6da191f225695",
+        "android_client_info": {
+          "package_name": "com.example.authentication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmVAJjqnBpFLZIjO90AYJkMKtQcmeT9E4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
